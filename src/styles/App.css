@@ -1,0 +1,134 @@
+/* src/styles/App.css */
+/* Rôle Membre 1 — CSS classique : mise en page générale de l'application */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f7f3ea;
+  color: #24312a;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app {
+  width: min(1180px, 100% - 32px);
+  margin: 0 auto;
+  padding: 24px 0 32px;
+}
+
+.app-header,
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  padding: 28px;
+  border-radius: 18px;
+  background-color: #1d6f42;
+  color: #ffffff;
+}
+
+.app-header h1 {
+  margin: 4px 0 8px;
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  letter-spacing: 0.04em;
+}
+
+.app-eyebrow {
+  margin: 0;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #f3d98b;
+}
+
+.app-subtitle {
+  margin: 0;
+  max-width: 620px;
+  line-height: 1.5;
+}
+
+.header-counters {
+  display: grid;
+  gap: 10px;
+  min-width: 220px;
+  padding: 16px;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.filters-bar {
+  margin: 22px 0;
+  padding: 18px;
+  border: 1px solid #e2d9c8;
+  border-radius: 14px;
+  background-color: #ffffff;
+}
+
+.filters-bar input[type="search"] {
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 11px 14px;
+  border: 1px solid #c9c9c9;
+  border-radius: 999px;
+}
+
+.main-layout,
+.catalog-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(300px, 1fr);
+  align-items: start;
+  gap: 22px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.empty-message {
+  padding: 28px;
+  border: 1px dashed #b9aa8d;
+  border-radius: 14px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.app-footer,
+.footer {
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 14px;
+  background-color: #24312a;
+  color: #ffffff;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.app-footer p {
+  margin: 4px 0;
+}
+
+@media (max-width: 820px) {
+  .app-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .header-counters {
+    width: 100%;
+  }
+
+  .main-layout,
+.catalog-layout {
+    grid-template-columns: 1fr;
+  }
+}
